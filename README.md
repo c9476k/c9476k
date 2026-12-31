@@ -169,14 +169,13 @@ philosophy:    "Honest boundaries. Reproducible results. Document every pitfall.
   <img src="https://streak-stats.demolab.com?user=c9476k&hide_border=true&theme=tokyonight" alt="GitHub Streak" />
 </picture>
 
-<!--
-可选：启用贡献贪吃蛇动画（搭配 .github/workflows/snake.yml 运行一次后取消下方注释）
+<br />
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/c9476k/c9476k/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/c9476k/c9476k/output/github-contribution-grid-snake.svg" />
   <img alt="GitHub Contribution Grid Snake" src="https://raw.githubusercontent.com/c9476k/c9476k/output/github-contribution-grid-snake.svg" />
 </picture>
--->
 
 </div>
 
